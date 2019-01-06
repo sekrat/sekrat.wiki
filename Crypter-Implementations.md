@@ -22,7 +22,7 @@ func main() {
 
 ## aescrypter ##
 
-[`aescrypter`](https://github.com/sekrat/aescrypter) is a `sekrat.Crypter` implementation that uses the AES-256-GCM algorithm to encrypt/decrypt the secrets that you manage.
+[aescrypter](https://github.com/sekrat/aescrypter) is a `sekrat.Crypter` implementation that uses the AES-256-GCM algorithm to encrypt/decrypt the secrets that you manage.
 
 ### Usage ###
 
